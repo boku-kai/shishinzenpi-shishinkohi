@@ -1,0 +1,29 @@
+{
+ "id": "w006",
+ "repo": "shishinzenpi-shishinkohi",
+ "repository": "https://github.com/boku-kai/shishinzenpi-shishinkohi",
+ "title": "史晨前碑・史晨後碑",
+ "writer": "",
+ "script": "隷書",
+ "era": "後漢",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://www.metmuseum.org/art/collection/search/36445",
+   "original": "https://images.metmuseum.org/CRDImages/as/original/DP363587.jpg",
+   "license": "CC0 (The Met Open Access)",
+   "artist": "Unidentified artist",
+   "credit": "The Metropolitan Museum of Art, Gift of Mr. and Mrs. Wan-go H. C. Weng, 1992",
+   "description": "Rubbing of Stele for Shi Chen (Rubbing)",
+   "date": "19th century rubbing; stele dated 169 CE"
+  }
+ ],
+ "books": []
+}
